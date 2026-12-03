@@ -8,8 +8,13 @@ on:
     - cron: '0 12 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+  actions: write
+
 jobs:
   release:
+    # yamllint disable-line
     uses: rdkcentral/shared-go/.github/workflows/auto-releaser.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
     with:
       release-workflow: ci.yml

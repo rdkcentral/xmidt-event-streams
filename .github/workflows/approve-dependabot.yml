@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
+# SPDX-License-Identifier: Apache-2.0
+---
+name: 'Dependabot auto approval'
+
+on:
+  pull_request_target:
+
+permissions:
+  pull-requests: write
+  contents: write
+
+jobs:
+  approve:
+    # yamllint disable-line
+    uses: rdkcentral/shared-go/.github/workflows/approve-dependabot.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
+    secrets: inherit

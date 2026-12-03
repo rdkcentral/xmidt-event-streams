@@ -4,10 +4,10 @@
 package filter
 
 import (
-	"github.com/xmidt-org/xmidt-event-streams/internal/kinesis"
-	"github.com/xmidt-org/xmidt-event-streams/internal/metrics"
-	"github.com/xmidt-org/xmidt-event-streams/internal/queue"
-	"github.com/xmidt-org/xmidt-event-streams/internal/sender"
+	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
+	"github.com/rdkcentral/xmidt-event-streams/internal/metrics"
+	"github.com/rdkcentral/xmidt-event-streams/internal/queue"
+	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	"github.com/fogfish/opts"
 	kit "github.com/go-kit/kit/metrics"

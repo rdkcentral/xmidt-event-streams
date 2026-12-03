@@ -1,4 +1,4 @@
-module github.com/xmidt-org/xmidt-event-streams
+module github.com/rdkcentral/xmidt-event-streams
 
 go 1.26.0
 

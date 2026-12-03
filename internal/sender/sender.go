@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/kinesis"
+	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
 	"github.com/fogfish/opts"
 	"github.com/xmidt-org/wrp-go/v3"

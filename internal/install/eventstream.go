@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/xmidt-org/xmidt-event-streams/filter"
+	"github.com/rdkcentral/xmidt-event-streams/filter"
 
 	"github.com/alecthomas/kong"
 	"github.com/goschtalt/goschtalt"

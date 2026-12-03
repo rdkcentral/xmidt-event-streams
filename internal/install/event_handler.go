@@ -6,8 +6,8 @@ package install
 import (
 	"fmt"
 
-	"github.com/xmidt-org/xmidt-event-streams/filter"
-	"github.com/xmidt-org/xmidt-event-streams/internal/event"
+	"github.com/rdkcentral/xmidt-event-streams/filter"
+	"github.com/rdkcentral/xmidt-event-streams/internal/event"
 
 	"go.uber.org/fx"
 	"go.uber.org/zap"

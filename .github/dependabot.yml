@@ -19,6 +19,9 @@ updates:
       - dependency-name: "github.com/ugorji/go/codec"
         # ugorji 1.3 dropped GenHelper; wrp-go v3 codecgen needs 1.2.x
         versions: [">= 1.3.0"]
+      - dependency-name: "github.com/xmidt-org/bascule"
+        # auth code needs bascule 1.1.0 (jwx v2); see FOLLOW-ONS H1
+        versions: ["> 1.1.0"]
     directory: "/"
     schedule:
       interval: daily

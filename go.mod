@@ -106,7 +106,7 @@ require (
 	github.com/segmentio/ksuid v1.0.4
 	github.com/xmidt-org/bascule v1.1.0
 	github.com/xmidt-org/candlelight v0.2.1
-	github.com/xmidt-org/sallust v0.2.4
+	github.com/xmidt-org/sallust v0.2.10
 	github.com/xmidt-org/touchstone v0.1.9
 	gopkg.in/dealancer/validate.v2 v2.1.0
 )

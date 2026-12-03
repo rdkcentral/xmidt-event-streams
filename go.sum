@@ -163,8 +163,8 @@ github.com/xmidt-org/idock v0.6.25 h1:JIa5hxsfoY14R98TY1Zpu4e36p2/2LQ04UIvjcVRgP
 github.com/xmidt-org/idock v0.6.25/go.mod h1:HTYaATZIbpSq6PInGWjT1/aAsNKqYWQ/z195TYiKH2c=
 github.com/xmidt-org/retry v0.0.9 h1:w/wsmZjoi1lkT5Dks/k1uuApQIA68Z00h9jQeqDfIv0=
 github.com/xmidt-org/retry v0.0.9/go.mod h1:oGAxU4FN/EKp4eGhuiwmIRARo6ItURCneMuyJoR1Tm0=
-github.com/xmidt-org/sallust v0.2.4 h1:+87+5U8svbxvuz+Fg0fJoPCdY9LmlACKSq+NW3dqkFg=
-github.com/xmidt-org/sallust v0.2.4/go.mod h1:cJRPe2D9gDzCrA18y4XbOJmhAJH2Q1vvz+tZVnUH87Y=
+github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
+github.com/xmidt-org/sallust v0.2.10/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
 github.com/xmidt-org/touchstone v0.1.9 h1:4ziNLcZxmxeVtCtiXhFX2gBovzrPMFyrykvpBJn8OUw=
 github.com/xmidt-org/touchstone v0.1.9/go.mod h1:qlgAd8c/5JEX6ZajuysVAK85bvE0v5vZVmyKvqx4Yhw=
 github.com/xmidt-org/wrp-go/v3 v3.7.0 h1:m9ghdq79Zzb0WjomUJ02rzFpI0RK8KTjArYpNIwx1fc=

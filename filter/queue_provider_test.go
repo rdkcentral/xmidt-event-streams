@@ -9,9 +9,9 @@ import (
 	"github.com/rdkcentral/xmidt-event-streams/internal/queue"
 
 	"github.com/fogfish/opts"
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/wrp-go/v3"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zaptest"
 )

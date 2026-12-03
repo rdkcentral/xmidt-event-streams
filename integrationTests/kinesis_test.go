@@ -11,7 +11,7 @@ import (
 
 	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 func getKinesisRecords(ctx context.Context, expect int, k kinesis.KinesisClientAPI, sessionId string) ([]wrp.Message, error) {

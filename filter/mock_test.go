@@ -10,8 +10,8 @@ import (
 	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	kit "github.com/go-kit/kit/metrics"
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/stretchr/testify/mock"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 // NewMockCounter creates a new mock counter for testing

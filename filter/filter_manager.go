@@ -7,7 +7,7 @@ import (
 	"sync"
 
 	"github.com/fogfish/opts"
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 	"go.uber.org/zap"
 )
 

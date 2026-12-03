@@ -43,8 +43,7 @@ require (
 	github.com/segmentio/asm v1.2.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
-	github.com/ugorji/go/codec v1.2.12 // indirect
-	github.com/xmidt-org/httpaux v0.4.7 // indirect
+	github.com/ugorji/go/codec v1.2.14 // indirect
 	github.com/xmidt-org/wrp-go/v5 v5.4.7 // indirect
 	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
@@ -89,18 +88,18 @@ require (
 	github.com/k0kubun/pp/v3 v3.5.1
 	github.com/lestrrat-go/jwx/v2 v2.1.1
 	github.com/prometheus/client_golang v1.25.0
-	github.com/rdkcentral/arrange v0.5.15
+	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/candlelight v0.4.4
-	github.com/rdkcentral/httpaux v0.4.8
+	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/idock v0.6.27
-	github.com/rdkcentral/retry v0.0.12
+	github.com/rdkcentral/retry v0.0.13
 	github.com/rdkcentral/sallust v0.2.12
-	github.com/rdkcentral/touchstone v0.1.10
+	github.com/rdkcentral/touchstone v0.1.11
+	github.com/rdkcentral/wrp-go/v3 v3.7.2
 	github.com/satori/go.uuid v1.2.0
 	github.com/segmentio/ksuid v1.0.4
 	github.com/stretchr/testify v1.12.1
 	github.com/xmidt-org/bascule v1.1.0
-	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/sync v0.25.0

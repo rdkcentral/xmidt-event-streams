@@ -94,12 +94,12 @@ require (
 	github.com/rdkcentral/httpaux v0.4.8
 	github.com/rdkcentral/idock v0.6.27
 	github.com/rdkcentral/retry v0.0.12
+	github.com/rdkcentral/sallust v0.2.12
 	github.com/rdkcentral/touchstone v0.1.10
 	github.com/satori/go.uuid v1.2.0
 	github.com/segmentio/ksuid v1.0.4
 	github.com/stretchr/testify v1.12.1
 	github.com/xmidt-org/bascule v1.1.0
-	github.com/xmidt-org/sallust v0.2.4
 	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0

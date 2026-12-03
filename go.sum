@@ -141,6 +141,8 @@ github.com/rdkcentral/idock v0.6.27 h1:+4gM877tL92+wJlRZUu5sv3U5tY6UTxLKv7Zso0HN
 github.com/rdkcentral/idock v0.6.27/go.mod h1:/jmlbD6j2gP0ATPCKe0+TfXI4ObbyhpBpZFAQfcj74U=
 github.com/rdkcentral/retry v0.0.12 h1:1u+1MYU+S3rcArEnnzQDk0bKKP2Hpl5HPD6+5p3ZOdk=
 github.com/rdkcentral/retry v0.0.12/go.mod h1:uHLkXqSYuqJ1gevWkBxIHoPB8U1dOcXvTSQZerN0iEk=
+github.com/rdkcentral/sallust v0.2.12 h1:h/zPmnozv6vEqYdiFIrjFcw9dEg9ZbKAoY8cs/GYXTU=
+github.com/rdkcentral/sallust v0.2.12/go.mod h1:wK3HUwqA+FNnkLE9nvQKBa3vjyibtIuMc6NW49fm/aw=
 github.com/rdkcentral/touchstone v0.1.10 h1:3Yjl0FeboB6JrETVvOp1iF3QUU/PU9S5VOW0+PQZBdU=
 github.com/rdkcentral/touchstone v0.1.10/go.mod h1:GE2Xt36gzdcH1B0q+DvSkgLd5fCXRNgz2+vLwBTtNMc=
 github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=
@@ -167,8 +169,6 @@ github.com/xmidt-org/bascule v1.1.0 h1:IzdpDQ6HIKaVkQNvbLdmfv7BAmk15SnAJUPyEAVg/
 github.com/xmidt-org/bascule v1.1.0/go.mod h1:9pJ2rCAVNSANd3C276SuJEFwXIjZ8xofHV7LYh2ylWs=
 github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjCeQ=
 github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
-github.com/xmidt-org/sallust v0.2.4 h1:+87+5U8svbxvuz+Fg0fJoPCdY9LmlACKSq+NW3dqkFg=
-github.com/xmidt-org/sallust v0.2.4/go.mod h1:cJRPe2D9gDzCrA18y4XbOJmhAJH2Q1vvz+tZVnUH87Y=
 github.com/xmidt-org/wrp-go/v3 v3.7.0 h1:m9ghdq79Zzb0WjomUJ02rzFpI0RK8KTjArYpNIwx1fc=
 github.com/xmidt-org/wrp-go/v3 v3.7.0/go.mod h1:eyMj+q/7LQ4SU6Z3s6VOwuTVSh6/DJBb2soBGBFSung=
 github.com/xmidt-org/wrp-go/v5 v5.4.7 h1:BJuz1doC6emDJPli9vmXTsroKciU4CsBedu3YJYamv8=

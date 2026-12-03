@@ -10,9 +10,9 @@ import (
 
 	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
+	"github.com/rdkcentral/retry"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v3"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zaptest"

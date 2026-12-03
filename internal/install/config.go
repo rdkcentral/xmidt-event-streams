@@ -13,12 +13,12 @@ import (
 	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	"github.com/goschtalt/goschtalt"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/arrange/arrangepprof"
-	"github.com/xmidt-org/candlelight"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/arrange/arrangepprof"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchhttp"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchhttp"
 	"gopkg.in/dealancer/validate.v2"
 )
 

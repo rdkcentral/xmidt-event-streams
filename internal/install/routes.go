@@ -11,11 +11,11 @@ import (
 	"github.com/rdkcentral/xmidt-event-streams/internal/event"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/arrange/arrangepprof"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/arrange/arrangepprof"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/touchstone/touchhttp"
 	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/touchstone/touchhttp"
 	"go.uber.org/fx"
 )
 

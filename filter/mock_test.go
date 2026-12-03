@@ -6,8 +6,8 @@ package filter
 import (
 	"context"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/queue"
-	"github.com/xmidt-org/xmidt-event-streams/internal/sender"
+	"github.com/rdkcentral/xmidt-event-streams/internal/queue"
+	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	kit "github.com/go-kit/kit/metrics"
 	"github.com/stretchr/testify/mock"

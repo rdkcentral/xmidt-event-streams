@@ -14,7 +14,7 @@ import (
 
 	"github.com/xmidt-org/idock"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/install"
+	"github.com/rdkcentral/xmidt-event-streams/internal/install"
 )
 
 func TestMain(m *testing.M) {

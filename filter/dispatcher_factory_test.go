@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/sender"
+	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	"github.com/fogfish/opts"
 	"github.com/stretchr/testify/mock"

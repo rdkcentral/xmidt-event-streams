@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/auth"
-	"github.com/xmidt-org/xmidt-event-streams/internal/event"
+	"github.com/rdkcentral/xmidt-event-streams/internal/auth"
+	"github.com/rdkcentral/xmidt-event-streams/internal/event"
 
 	"github.com/go-chi/chi/v5"
 	"github.com/xmidt-org/arrange/arrangehttp"

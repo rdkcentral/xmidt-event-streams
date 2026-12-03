@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/kinesis"
+	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
 	"github.com/xmidt-org/wrp-go/v3"
 )

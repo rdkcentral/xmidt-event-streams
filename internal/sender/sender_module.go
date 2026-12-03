@@ -4,7 +4,7 @@
 package sender
 
 import (
-	"github.com/xmidt-org/xmidt-event-streams/internal/kinesis"
+	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
 	"github.com/fogfish/opts"
 	"go.uber.org/fx"

@@ -8,9 +8,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/xmidt-org/xmidt-event-streams/filter"
-	"github.com/xmidt-org/xmidt-event-streams/internal/auth"
-	"github.com/xmidt-org/xmidt-event-streams/internal/sender"
+	"github.com/rdkcentral/xmidt-event-streams/filter"
+	"github.com/rdkcentral/xmidt-event-streams/internal/auth"
+	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 
 	"github.com/goschtalt/goschtalt"
 	"github.com/xmidt-org/arrange/arrangehttp"

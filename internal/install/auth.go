@@ -4,7 +4,7 @@
 package install
 
 import (
-	"github.com/xmidt-org/xmidt-event-streams/internal/auth"
+	"github.com/rdkcentral/xmidt-event-streams/internal/auth"
 
 	"github.com/fogfish/opts"
 	"go.uber.org/fx"

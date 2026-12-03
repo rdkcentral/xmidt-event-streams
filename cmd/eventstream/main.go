@@ -8,7 +8,7 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/install"
+	"github.com/rdkcentral/xmidt-event-streams/internal/install"
 )
 
 func main() {

@@ -4,7 +4,7 @@
 package filter
 
 import (
-	"github.com/xmidt-org/xmidt-event-streams/internal/queue"
+	"github.com/rdkcentral/xmidt-event-streams/internal/queue"
 
 	"github.com/fogfish/opts"
 	"github.com/xmidt-org/wrp-go/v3"

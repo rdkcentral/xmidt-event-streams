@@ -6,7 +6,7 @@ package filter
 import (
 	"testing"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/queue"
+	"github.com/rdkcentral/xmidt-event-streams/internal/queue"
 
 	kit "github.com/go-kit/kit/metrics"
 	"github.com/stretchr/testify/mock"

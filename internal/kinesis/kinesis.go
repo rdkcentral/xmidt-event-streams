@@ -16,8 +16,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/kinesis"
 	"github.com/aws/aws-sdk-go-v2/service/kinesis/types"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/batch"
-	"github.com/xmidt-org/xmidt-event-streams/internal/log"
+	"github.com/rdkcentral/xmidt-event-streams/internal/batch"
+	"github.com/rdkcentral/xmidt-event-streams/internal/log"
 
 	"github.com/aws/aws-sdk-go-v2/service/sts"
 	"github.com/fogfish/opts"

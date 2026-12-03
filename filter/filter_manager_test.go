@@ -16,7 +16,7 @@ import (
 	"go.uber.org/zap"
 	"go.uber.org/zap/zaptest"
 
-	"github.com/xmidt-org/xmidt-event-streams/internal/sender"
+	"github.com/rdkcentral/xmidt-event-streams/internal/sender"
 )
 
 // FilterManagerTestSuite contains tests for FilterManager functionality

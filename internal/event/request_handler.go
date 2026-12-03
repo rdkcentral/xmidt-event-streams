@@ -13,7 +13,7 @@ import (
 	"github.com/fogfish/opts"
 	uuid "github.com/satori/go.uuid"
 
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 const MAX_OUTSTANDING_DEFAULT = 10000

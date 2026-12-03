@@ -12,8 +12,8 @@ import (
 	"github.com/rdkcentral/xmidt-event-streams/internal/kinesis"
 
 	"github.com/fogfish/opts"
-	"github.com/xmidt-org/retry"
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/wrp-go/v3"
 	"go.uber.org/zap"
 )
 

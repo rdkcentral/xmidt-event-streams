@@ -28,6 +28,7 @@ jobs:
       release-docker-minor:  true
       release-arch-arm64:    true
       release-arch-amd64:    true
+    tests-min-threshold: 77
     secrets: inherit
   
       

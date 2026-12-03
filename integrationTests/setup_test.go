@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xmidt-org/idock"
+	"github.com/rdkcentral/idock"
 
 	"github.com/rdkcentral/xmidt-event-streams/internal/install"
 )

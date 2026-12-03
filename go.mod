@@ -82,7 +82,7 @@ require (
 	github.com/fogfish/opts v0.0.5
 	github.com/go-chi/chi/v5 v5.2.5
 	github.com/go-kit/kit v0.13.0
-	github.com/goschtalt/goschtalt v0.27.0
+	github.com/goschtalt/goschtalt v0.28.1
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/k0kubun/pp/v3 v3.5.1

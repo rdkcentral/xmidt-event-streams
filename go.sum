@@ -159,8 +159,8 @@ github.com/xmidt-org/bascule v1.1.0 h1:IzdpDQ6HIKaVkQNvbLdmfv7BAmk15SnAJUPyEAVg/
 github.com/xmidt-org/bascule v1.1.0/go.mod h1:9pJ2rCAVNSANd3C276SuJEFwXIjZ8xofHV7LYh2ylWs=
 github.com/xmidt-org/candlelight v0.2.1 h1:vbstNO5Jz8EWbkuZtHCA8HV6ngFwp4IJgfiCW4vKM3c=
 github.com/xmidt-org/candlelight v0.2.1/go.mod h1:lA3d2jFvE3/xv0huXmB2yqiCoKxIBGUJkm3d8lvpU+k=
-github.com/xmidt-org/httpaux v0.4.5 h1:+/YVnfWlUn7FJJbNguYgBPxzih32lPGEt30sSSPN2F0=
-github.com/xmidt-org/httpaux v0.4.5/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
+github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjCeQ=
+github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
 github.com/xmidt-org/idock v0.6.25 h1:JIa5hxsfoY14R98TY1Zpu4e36p2/2LQ04UIvjcVRgPM=
 github.com/xmidt-org/idock v0.6.25/go.mod h1:HTYaATZIbpSq6PInGWjT1/aAsNKqYWQ/z195TYiKH2c=
 github.com/xmidt-org/retry v0.0.9 h1:w/wsmZjoi1lkT5Dks/k1uuApQIA68Z00h9jQeqDfIv0=

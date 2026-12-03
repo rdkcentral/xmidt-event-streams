@@ -14,7 +14,7 @@ require (
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v2 v2.1.1
 	github.com/prometheus/client_golang v1.20.5
-	github.com/prometheus/client_model v0.6.2
+	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/satori/go.uuid v1.2.0
 	github.com/stretchr/testify v1.11.1
 	github.com/xmidt-org/arrange v0.5.1
@@ -23,7 +23,7 @@ require (
 	github.com/xmidt-org/retry v0.0.4
 	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.uber.org/fx v1.24.0
-	go.uber.org/zap v1.27.1
+	go.uber.org/zap v1.28.0
 	golang.org/x/sync v0.20.0
 )
 

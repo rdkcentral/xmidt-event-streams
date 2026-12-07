@@ -95,7 +95,7 @@ require (
 	github.com/rdkcentral/retry v0.0.13
 	github.com/rdkcentral/sallust v0.2.12
 	github.com/rdkcentral/touchstone v0.1.11
-	github.com/rdkcentral/wrp-go/v3 v3.7.2
+	github.com/rdkcentral/wrp-go/v3 v3.7.5
 	github.com/satori/go.uuid v1.2.0
 	github.com/segmentio/ksuid v1.0.4
 	github.com/stretchr/testify v1.12.1

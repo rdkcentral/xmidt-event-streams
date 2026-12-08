@@ -5,13 +5,14 @@ package auth
 
 import (
 	"context"
+	"errors"
 	"net/http"
 
 	"github.com/fogfish/opts"
-	"github.com/lestrrat-go/jwx/v2/jwt"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculejwt"
+	"github.com/lestrrat-go/jwx/v4/jwt"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculejwt"
 	"go.uber.org/zap"
 )
 
@@ -63,12 +64,14 @@ func New(opt []opts.Option[Auth]) (*Auth, error) {
 	if auth.isBasic {
 		m, err = auth.GetBasicAuthMiddleware()
 		if err != nil {
-			auth.logger.Error("error creatin basic auth middleware", zap.Error(err))
+			auth.logger.Error("error creating basic auth middleware", zap.Error(err))
+			return nil, err
 		}
 	} else {
 		m, err = auth.GetJwtAuthMiddleware(context.Background())
 		if err != nil {
-			auth.logger.Error("error creatin jwt auth middleware", zap.Error(err))
+			auth.logger.Error("error creating jwt auth middleware", zap.Error(err))
+			return nil, err
 		}
 	}
 
@@ -110,7 +113,12 @@ func (auth *Auth) GetBasicAuthMiddleware() (*basculehttp.Middleware, error) {
 
 func (auth *Auth) GetJwtAuthMiddleware(ctx context.Context) (*basculehttp.Middleware, error) {
 	keys, err := auth.keyProvider.GetKeys(ctx)
-	if err != nil {
+	switch {
+	case errors.Is(err, ErrKeysNotReady) && keys != nil:
+		// Start anyway. The keys keep refreshing in the background, and
+		// tokens are rejected until the first fetch succeeds.
+		auth.logger.Warn("public keys not fetched yet; jwt auth will reject tokens until they are", zap.Error(err))
+	case err != nil:
 		auth.logger.Error("error getting public keys", zap.Error(err))
 		return nil, err
 	}

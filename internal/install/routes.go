@@ -13,9 +13,9 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/rdkcentral/arrange/arrangehttp"
 	"github.com/rdkcentral/arrange/arrangepprof"
+	"github.com/rdkcentral/bascule/basculehttp"
 	"github.com/rdkcentral/httpaux"
 	"github.com/rdkcentral/touchstone/touchhttp"
-	"github.com/xmidt-org/bascule/basculehttp"
 	"go.uber.org/fx"
 )
 

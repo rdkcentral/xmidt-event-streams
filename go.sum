@@ -139,8 +139,8 @@ github.com/rdkcentral/candlelight v0.4.6 h1:g5a6mOQk9kMkioUVLPSkYC7+7AK4jQzeioH3
 github.com/rdkcentral/candlelight v0.4.6/go.mod h1:GHqBfkSfuk6WIszHb6M1JAHUXCqB3E6gtUEczQTqqf0=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
 github.com/rdkcentral/httpaux v0.4.9/go.mod h1:2SeqsLeAxKw8BhUEjNo9N/kMuWIcbZRsApznnF0sDgE=
-github.com/rdkcentral/idock v0.6.27 h1:+4gM877tL92+wJlRZUu5sv3U5tY6UTxLKv7Zso0HNGg=
-github.com/rdkcentral/idock v0.6.27/go.mod h1:/jmlbD6j2gP0ATPCKe0+TfXI4ObbyhpBpZFAQfcj74U=
+github.com/rdkcentral/idock v0.6.28 h1:FjUj7SvgGrg63k7Bn+R9GdJJE6aerHULF/ewvZDGA3I=
+github.com/rdkcentral/idock v0.6.28/go.mod h1:/jmlbD6j2gP0ATPCKe0+TfXI4ObbyhpBpZFAQfcj74U=
 github.com/rdkcentral/retry v0.0.13 h1:U47Ye3x9i8PIFFsZsk8IMo9GbMHkjd2QTHl/qNicweE=
 github.com/rdkcentral/retry v0.0.13/go.mod h1:uHLkXqSYuqJ1gevWkBxIHoPB8U1dOcXvTSQZerN0iEk=
 github.com/rdkcentral/sallust v0.2.13 h1:5yIfavcXxbWqIQ5JaN+Is/XphDhzuJr2uj1MgVB/VIE=

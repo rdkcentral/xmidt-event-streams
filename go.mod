@@ -91,7 +91,7 @@ require (
 	github.com/rdkcentral/bascule v1.8.9
 	github.com/rdkcentral/candlelight v0.4.6
 	github.com/rdkcentral/httpaux v0.4.9
-	github.com/rdkcentral/idock v0.6.27
+	github.com/rdkcentral/idock v0.6.28
 	github.com/rdkcentral/retry v0.0.13
 	github.com/rdkcentral/sallust v0.2.13
 	github.com/rdkcentral/touchstone v0.1.12

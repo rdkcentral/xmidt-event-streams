@@ -133,8 +133,8 @@ github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef h1:NKxTG6GVGbfMXc2m
 github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef/go.mod h1:tcaRap0jS3eifrEEllL6ZMd9dg8IlDpi2S1oARrQ+NI=
 github.com/rdkcentral/arrange v0.5.17 h1:O1jiubcrZJ+geaNAGTB7BsU3Mij5CXrzux9OBc25XUs=
 github.com/rdkcentral/arrange v0.5.17/go.mod h1:fSyAXlX2wjaXlRqQNh0m+OAUp+q0dqMBBgGPl3WO8+Q=
-github.com/rdkcentral/bascule v1.8.9 h1:DWLMbeIOfBwVQ0jWLgU0vjsoL9d6AmSjkSd/z6xjxss=
-github.com/rdkcentral/bascule v1.8.9/go.mod h1:GO9EYJDBVafUn29XywWNqVuijyGPazYVqZfjrU51/vs=
+github.com/rdkcentral/bascule v1.8.10 h1:GvVhQrTROFbia1SBBKdG1Dv7fta5EqbGI/A5Z+GJn98=
+github.com/rdkcentral/bascule v1.8.10/go.mod h1:C667ww668GWKXVQDD1hcCJ2eoykv+ait/8vk+IACov4=
 github.com/rdkcentral/candlelight v0.4.6 h1:g5a6mOQk9kMkioUVLPSkYC7+7AK4jQzeioH32VIc6sY=
 github.com/rdkcentral/candlelight v0.4.6/go.mod h1:GHqBfkSfuk6WIszHb6M1JAHUXCqB3E6gtUEczQTqqf0=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
